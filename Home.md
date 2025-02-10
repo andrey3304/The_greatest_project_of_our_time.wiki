@@ -1,0 +1,2 @@
+Welcome to the The_greatest_project_of_our_time wiki!
+The project was written by three schoolchildren from Moscow while studying at Yandex Lyceum. Andrey Belikov, Egor Chelnakov, and Egor Sovetov are the first developers of this project.
